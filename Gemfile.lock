@@ -145,7 +145,7 @@ GEM
     hashery (2.1.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.0.3)
+    image_processing (2.1.0)
     io-console (0.8.2)
     irb (1.17.0)
       pp (>= 0.6.0)
@@ -450,7 +450,7 @@ DEPENDENCIES
   debug
   devise
   dotenv-rails
-  image_processing (~> 2.0)
+  image_processing (~> 2.1)
   kamal
   pdf-reader
   pg (~> 1.1)
